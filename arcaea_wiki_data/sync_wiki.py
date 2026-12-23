@@ -6,6 +6,7 @@ import html
 import json
 import os
 import re
+import ssl
 import time
 from pathlib import Path
 from typing import TypeGuard
@@ -18,6 +19,21 @@ os.environ.setdefault("PYWIKIBOT_DIR", str(PROJECT_ROOT))
 import pywikibot  # noqa: E402
 from pywikibot.comms import http  # noqa: E402
 from pywikibot.site import BaseSite  # noqa: E402
+from requests.adapters import HTTPAdapter  # noqa: E402
+
+
+class WikiAdapter(HTTPAdapter):
+    """Limit the Wiki connection to TLS 1.2, retaining certificate validation."""
+
+    def build_connection_pool_key_attributes(self, request, verify, cert=None):
+        """Set protocol bounds on the connection pool for this host."""
+        host, pool = super().build_connection_pool_key_attributes(request, verify, cert)
+        pool["ssl_minimum_version"] = pool["ssl_maximum_version"] = ssl.TLSVersion.TLSv1_2
+        return host, pool
+
+
+for prefix in ("https://wiki.arcaea.cn/", "https://wiki.arcaea.cn:443/"):
+    http.session.mount(prefix, WikiAdapter())
 
 OUTPUT_DIR = INTL_OUTPUT
 
@@ -321,6 +337,8 @@ def main() -> None:
 
         site.login()
         ensure_authenticated(site, "Masertwer")
+        if not site.has_right("bot"):
+            raise RuntimeError("Wiki sync requires bot rights")
     else:
         print("Dry-run mode: skip login and do not write edits.")
 

@@ -81,7 +81,11 @@ jobs:
         env:
           APK: ${{ steps.acquire.outputs.apk }}
           VERSION: ${{ steps.acquire.outputs.version }}
-        run: uv run python -m arcaea_wiki_data.update --apk "$APK" --version "$VERSION"
+        run: |
+          mkdir -p .pipeline/baseline
+          cp -r output/intl/{songs,char,version} .pipeline/baseline/
+          uv run python -m arcaea_wiki_data.update --apk "$APK" --version "$VERSION"
+          uv run python -m arcaea_wiki_data.release_pages --prepare .pipeline/baseline
 
       - name: Save generated Wiki data
         if: ${{ !cancelled() && steps.generate.outcome == 'success' && steps.images.outcome == 'success' }}
@@ -93,6 +97,7 @@ jobs:
           fi
 
       - name: Sync Wiki pages
+        id: sync
         if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
         env:
           PYWIKIBOT_PASSWORD_FILE_CONTENT: ${{ secrets.PYWIKIBOT_PASSWORD_FILE_CONTENT }}
@@ -100,3 +105,9 @@ jobs:
         run: |
           test -n "$PYWIKIBOT_PASSWORD_FILE_CONTENT"
           uv run python -m arcaea_wiki_data.sync_wiki --summary "Bot: Sync data to v$VERSION"
+
+      - name: Create new articles and categories
+        if: ${{ !cancelled() && steps.sync.outcome == 'success' && steps.images.outcome == 'success' }}
+        env:
+          PYWIKIBOT_PASSWORD_FILE_CONTENT: ${{ secrets.PYWIKIBOT_PASSWORD_FILE_CONTENT }}
+        run: uv run python -m arcaea_wiki_data.release_pages --publish

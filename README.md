@@ -15,6 +15,7 @@ arcaea_wiki_data/          Python modules; run with python -m arcaea_wiki_data.<
   story_history.py        Complete story snapshot export
   sync_wiki.py            Wiki page publication
   sync_images.py          New artwork publication
+  release_pages.py        Create new articles and categories after data sync
   sync_cn.py              Local rooted CN client extraction and publication
   cn_overlay.py           CN differences against the international baseline
 data/manual.json          Maintained story metadata overrides
@@ -90,6 +91,27 @@ full-size assets (excluding thumbnails, multiplayer crops, and background effect
 layers), using `{{Information Arcaea}}` and `{{Non-free fair use in}}`
 (upload and bot rights required). Any failed candidate fails the step after
 attempting the rest so the previous baseline remains intact.
+
+### Release articles
+
+The update workflow keeps the pre-export lists and version, then runs
+`release_pages --prepare .pipeline/baseline` after export. It commits the
+resulting `output/intl/release.json` with the data. Same-version retries reuse
+this delta. After successful artwork and data publication, the bot lists and
+creates missing song and partner pages, version and awakening categories,
+background categories with verified images, and pack categories with existing
+targets. Preview the saved delta with:
+
+```bash
+uv run python -m arcaea_wiki_data.release_pages --dry-run
+```
+
+Publication uses `--publish`, requires bot rights, and uses create-only edits
+for articles and categories. The only shared page edited by this step is
+`Template:PartnerSummary.json`: missing base names with a unique matching
+translation key are appended against the revision read during planning.
+Check `[review]` lines for ambiguous names, absent files and unresolved pack
+targets. Leave editorial notes, skill explanations and navigation to editors.
 
 ## Story history
 
