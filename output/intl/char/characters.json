@@ -2930,5 +2930,32 @@
           "阿米娅",
           "阿米婭"
       ]
+  },
+  {
+      "character_id": 103,
+      "base_character": false,
+      "base_character_id": 89,
+      "name": "nonoka_winter",
+      "char_type": 0,
+      "is_available": false,
+      "is_previewable": false,
+      "base_frag": 52.5,
+      "base_prog": 32.5,
+      "base_over": 50,
+      "max_frag": 82,
+      "max_prog": 50,
+      "max_over": 78,
+      "skill_id": "skill_nonoka_winter",
+      "skill_unlock_level": 0,
+      "version_from": "7.3.10",
+      "search_strings": [
+          "野乃香冬日",
+          "ののかうぃんたー",
+          "うぃんたーののか",
+          "겨울 노노카",
+          "노노카 겨울",
+          "겨울 노노카",
+          "노노카 겨울"
+      ]
   }
 ]

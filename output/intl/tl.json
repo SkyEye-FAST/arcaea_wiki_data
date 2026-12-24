@@ -1106,7 +1106,7 @@
   "Below the selected Partner, their skills and stats are displayed.\nThese can affect the results of gameplay, but not your score.": {
     "zh-Hans": "当前选择的搭档的技能与能力，将显示于搭档下方。\n技能与能力将对游玩过程造成影响，但不影响实际获得的分数。",
     "zh-Hant": "目前選擇的搭檔的技能與能力，將顯示於搭檔下方。\n技能與能力將對遊玩過程造成影響，但不影響實際獲得的分數。",
-    "ja": "『パートナー』を選択すると、スキルの効果とステータス値が画面下に表示されます。\nこの数値やスキルに応じて、ゲームに様々な効果が現れますが、スコア計算には影響しません。",
+    "ja": "『パートナー』を選ぶと、ステータス値とスキル効果が下部に表示されます。\nこの数値や効果に応じて様々な効果がゲームに現れますが、スコアには影響しません。",
     "ko": "선택한 파트너 밑에는, 스킬과 능력치가 표기됩니다.\n스킬과 능력치는 게임플레이 자체에 영향을 끼치고, 점수에는 영향이 없습니다."
   },
   "Beyond": {
@@ -4262,7 +4262,7 @@
   "Motion": {
     "zh-Hans": "动态",
     "zh-Hant": "動態",
-    "ja": "モーション設定",
+    "ja": "モーション",
     "ko": "모션"
   },
   "Motion Partner": {
@@ -5288,7 +5288,7 @@
   "Progress through World Mode to earn songs, Partners, and other rewards.": {
     "zh-Hans": "在「世界模式」中，可通过推进地图获得歌曲、搭档等各种奖励。",
     "zh-Hant": "在「世界模式」中，可透過推進地圖獲得歌曲、搭檔等各種獎勵。",
-    "ja": "『World Mode』からは、様々な楽曲やパートナーの解禁、他にもアイテムなどを獲得することが可能です。",
+    "ja": "『World Mode』からは、様々な楽曲やパートナーの解禁、\n他にもアイテムなどを獲得することが可能です。",
     "ko": "월드 모드를 진행하여 다양한 악곡, 파트너, 기타 보상을 얻어보세요."
   },
   "Progress through a total of %@X steps in this chapter in order to unlock this Map": {
@@ -5566,6 +5566,12 @@
     "zh-Hant": "回憶率收集速度在50%以上時放緩\n並在50%以下時增快",
     "ja": "想起率が50%を下回るほど増加量アップ\n50%を上回るほど増加量ダウン",
     "ko": "회상률 50% 이상일시 증가량 저하\n50% 이하일시 증가량 상승"
+  },
+  "Recollection Rate loss and FRAG increase\nbased on Grade": {
+    "zh-Hans": "回忆率减少程度及 FRAG 数值\n根据歌曲评级提升",
+    "zh-Hant": "回憶率減少程度及 FRAG 數值\n根據歌曲評級提升",
+    "ja": "想起ゲージの減退率とFRAG値が\nグレードに依存して上昇する",
+    "ko": "달성도에 따라 회상률 상실률 및 FRAG 증가"
   },
   "Recollection loss 4x if not using BALANCE Partner": {
     "zh-Hans": "搭档类型非平衡型时回忆率损失量提升至四倍",
@@ -6572,7 +6578,7 @@
   "Steps granted are based on song difficulty, your performance from song play,\nyour Partner's STEP stat, and at times your Partner's Skill.": {
     "zh-Hans": "获得的步数多少依歌曲的难度、您的游玩表现，以及搭档的 STEP 能力而定。\n部分搭档的技能也可能影响获得的步数。",
     "zh-Hant": "獲得的步數多寡依歌曲的難度、您的遊玩表現，以及搭檔的 STEP 能力而定。\n部分搭檔的技能也可能影響獲得的步數。",
-    "ja": "『ステップ数』は、プレイした1曲の難易度と、そのスコア、そして『パートナー』のステータス項目の一つ『STEP値』\nによって算出されます。『パートナー』のスキルが影響することもあります。",
+    "ja": "『ステップ数』は、プレイ楽曲の難易度とスコア、現パートナーの『STEP値』によって算出されます。\n『パートナー』のスキルが影響することもあります。",
     "ko": "STEP은 악곡 난이도. 악곡 플레이 퍼포먼스,\n파트너의 STEP 능력치, 파트너의 STEP 관련 스킬에 따라 부여됩니다."
   },
   "Stop in between, and start again.": {
@@ -7502,7 +7508,7 @@
   "Unobtained Partners are previewed at max level and cannot be selected.": {
     "zh-Hans": "尚未获得的搭档无法使用，\n但可点击预览该搭档达最高等级时的能力。",
     "zh-Hant": "尚未獲得的搭檔無法使用，\n但可點擊預覽該搭檔達最高等級時的能力。",
-    "ja": "獲得していない『パートナー』は、最大レベルでプレビュー表示されますが、選択することは出来ません。",
+    "ja": "獲得していない『パートナー』は、最大レベルでプレビュー表示されますが、\n選択することは出来ません。",
     "ko": "미획득 파트너는 최대 레벨 상태로 미리보기가 가능하며, 선택할 수 없습니다."
   },
   "Unowned": {

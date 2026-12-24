@@ -3841,6 +3841,13 @@ msgstr ""
 "回忆率收集速度在50%以上时放缓\n"
 "并在50%以下时增快"
 
+msgid ""
+"Recollection Rate loss and FRAG increase\n"
+"based on Grade"
+msgstr ""
+"回忆率减少程度及 FRAG 数值\n"
+"根据歌曲评级提升"
+
 msgid "Recollection loss 4x if not using BALANCE Partner"
 msgstr "搭档类型非平衡型时回忆率损失量提升至四倍"
 

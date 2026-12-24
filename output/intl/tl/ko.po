@@ -3905,6 +3905,11 @@ msgstr ""
 "회상률 50% 이상일시 증가량 저하\n"
 "50% 이하일시 증가량 상승"
 
+msgid ""
+"Recollection Rate loss and FRAG increase\n"
+"based on Grade"
+msgstr "달성도에 따라 회상률 상실률 및 FRAG 증가"
+
 msgid "Recollection loss 4x if not using BALANCE Partner"
 msgstr "BALANCE 파트너 미선택시 회상률 상실 x4"
 

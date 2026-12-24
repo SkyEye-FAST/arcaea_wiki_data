@@ -569,7 +569,12 @@
             "alive": 567,
             "hascome": 568,
             "opspectheme": 569,
-            "somniomancer": 570
+            "somniomancer": 570,
+            "bittertimes": 571,
+            "dancingmoon": 572,
+            "macchitodoncho": 573,
+            "everything": 574,
+            "raiden": 575
         },
         "name": {
             "Sayonara Hatsukoi": 1,
@@ -1137,7 +1142,12 @@
             "ALIVE": 567,
             "......已至。": 568,
             "Operation Spectrum Battle Theme": 569,
-            "Somniomancer [null set]": 570
+            "Somniomancer [null set]": 570,
+            "Bitter Times": 571,
+            "Dancing on the Moon": 572,
+            "Match to Doncho": 573,
+            "Everything": 574,
+            "Rαiden": 575
         }
     },
     "ns": {
