@@ -1,15 +1,7 @@
 {
-  "version": "7.3.10",
-  "songs": [
-    "bittertimes",
-    "dancingmoon",
-    "macchitodoncho",
-    "everything",
-    "raiden"
-  ],
-  "partners": [
-    103
-  ],
+  "version": "7.3.11",
+  "songs": [],
+  "partners": [],
   "backgrounds": [],
   "awakenings": [],
   "packs": []
