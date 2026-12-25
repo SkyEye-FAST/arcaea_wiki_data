@@ -961,7 +961,7 @@ return {
         ["hidden"] = "1",
         ["hasCg"] = "1",
         ["icon"] = "acheron",
-        ["condition"] = "解锁[[ALTER EGO]]后，游玩[[Absolute Nihil]]内的任意曲目并触发[[世界模式地图详表 (移动版常驻)#9-11|地图9-11]]的解锁",
+        ["condition"] = "解锁[[ALTER EGO]]后，游玩[[Absolute Nihil]]内的任意曲目并触发[[世界模式地图详表/移动版/常驻#9-11|地图9-11]]的解锁",
     },
     ["13-1"] = {
         ["icon"] = "crimsonthrone",
