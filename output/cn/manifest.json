@@ -1,38 +1,38 @@
 {
     "package": "com.xd.arcaea.tapcn",
     "active_root": "/data/data/com.xd.arcaea.tapcn/files/cb/active",
-    "versionName": "7.2.0",
-    "versionCode": "285",
+    "versionName": "7.3.10",
+    "versionCode": "1210601",
     "files": {
         "songs/songlist": {
             "source": "songs/songlist",
-            "sha256": "a929676b309eeb81f6d17cfbbf2669183a2e659b1a3012459888487e07ae14c0",
-            "bytes": 1113419,
-            "entries": 561
+            "sha256": "aa75f584a7049262f2d79cfb930051c1a28b8443c5a66990b2cfbed86688570a",
+            "bytes": 1143095,
+            "entries": 575
         },
         "songs/packlist": {
             "source": "songs/packlist",
-            "sha256": "10fab4e051e47540b4a1e90a58e9749084d7ee794bf805979ab562dfca5bd89e",
-            "bytes": 108931,
-            "entries": 63
+            "sha256": "94b58f3c292d1c6cf017a1942167e0c81a7a70c1917c0e4e356a099560293acf",
+            "bytes": 111248,
+            "entries": 64
         },
         "songs/unlocks": {
             "source": "songs/unlocks",
-            "sha256": "a576df39fec71f6158e239f90a6129084046b597d01b54f08fe88ea879fb3e37",
-            "bytes": 154425,
-            "entries": 483
+            "sha256": "a8f225ca746d07924e3adfc934ba4cecf937b0e44e438b99408092eb10f7d53a",
+            "bytes": 159896,
+            "entries": 497
         },
         "tl/zh-Hans_merged_automatic.mo": {
             "source": "tl/zh-Hans_merged_automatic.mo",
-            "sha256": "35125afa5155418ad84e27069e6f75dfe12456c6a0a631e0e9e11bcd4cc0fe94",
-            "bytes": 136094,
-            "entries": 1425
+            "sha256": "32a31f34638dde645df10017e42c730ff140000e007ceb9a179a6fb171a47570",
+            "bytes": 137395,
+            "entries": 1436
         },
         "tl.json": {
             "source": "tl/zh-Hans_merged_automatic.mo",
-            "sha256": "02fc84b9de3d624e68b6851e2d367573432c8af8ffa83b83d2856d332d969ab3",
-            "bytes": 120505,
-            "entries": 1425
+            "sha256": "bd0ac0816cfb191252551ff57c7010bda1c1c9dbc758f5bc5f98ad0c3d29683e",
+            "bytes": 121632,
+            "entries": 1436
         }
     }
 }

@@ -328,6 +328,7 @@
       "id": "eden",
       "section": "mainstory2",
       "plus_character": 71,
+      "custom_banner": true,
       "name_localized": {
         "en": "Lasting Eden",
         "zh-Hans_override": "永恒伊甸"
@@ -489,6 +490,7 @@
       "id": "dividedheart",
       "section": "sidestory",
       "plus_character": 99,
+      "custom_banner": true,
       "name_localized": {
         "en": "Divided Heart",
         "zh-Hans_override": "歧路心象"
