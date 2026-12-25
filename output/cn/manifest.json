@@ -1,8 +1,8 @@
 {
     "package": "com.xd.arcaea.tapcn",
     "active_root": "/data/data/com.xd.arcaea.tapcn/files/cb/active",
-    "versionName": "7.3.10",
-    "versionCode": "1210601",
+    "versionName": "7.3.11",
+    "versionCode": "1210650",
     "files": {
         "songs/songlist": {
             "source": "songs/songlist",
